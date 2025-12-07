@@ -1,0 +1,15 @@
+D:\paradaya\C#\SumEventNumbers\bin\Debug\net10.0\SumEventNumbers.exe
+D:\paradaya\C#\SumEventNumbers\bin\Debug\net10.0\SumEventNumbers.deps.json
+D:\paradaya\C#\SumEventNumbers\bin\Debug\net10.0\SumEventNumbers.runtimeconfig.json
+D:\paradaya\C#\SumEventNumbers\bin\Debug\net10.0\SumEventNumbers.dll
+D:\paradaya\C#\SumEventNumbers\bin\Debug\net10.0\SumEventNumbers.pdb
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.AssemblyInfoInputs.cache
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.AssemblyInfo.cs
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.csproj.CoreCompileInputs.cache
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.sourcelink.json
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.dll
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\refint\SumEventNumbers.dll
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.pdb
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\SumEventNumbers.genruntimeconfig.cache
+D:\paradaya\C#\SumEventNumbers\obj\Debug\net10.0\ref\SumEventNumbers.dll
